@@ -1,5 +1,3 @@
-## Story
-
 # Story
 
 *Actor does something* or *MeTL should...*
