@@ -2,22 +2,4 @@ Requirements are captured in [Jira](stackableregiments.atlassian.net), using a K
 
 There are three main [[Issue Types]]: Story, Bug and Improvement.  Each of these may have subtasks.
 
-# Workflow
-
-## Backlog
-
-## Ready for Dev
-
-## In Dev
-
-## Dev Complete
-
-## Merged to /release
-
-## In Test
-
-## Ready for Prod
-
-## Done
-
-## Closed
+Issues transition through [[Workflow]] to track progress.
