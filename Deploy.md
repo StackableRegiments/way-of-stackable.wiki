@@ -2,11 +2,11 @@ SSH to the target server.
 
 # Deploy Artifact
 
-Download the new artifact:
+Download the new artifact (using gitId from [[Build]] step):
 
     $ sudo -i
     $ cd /srv/jetty/apps
-    $ ./release.sh <<gitId>>
+    $ ./release.sh <gitId>
 
 If any config needs to be updated:
  
@@ -19,8 +19,8 @@ Restart the server with the new artifact (and configuration if updated):
     
 # Verify Deployment
 
-    $ tail -f /srv/jetty/logs/<<yyyy_mm_dd>>.stderrout.log
+    $ tail -f /srv/jetty/logs/<yyyy_mm_dd>.stderrout.log
 
-Confirm that the last line is **Started @<<duration>>ms**.
+Confirm that the last line is **Started @<*duration*>ms**.
 
-Check the build number at **<<environment>>.stackableregiments.com/about**.
+Check the build number at **<*environment*>.stackableregiments.com/about**.
