@@ -1,6 +1,6 @@
 # Overview
 
-Capturing requirements and discussions between developers and clients to ensure they are retained forever, referenced by code changes and indexed for searchability.
+Capture requirements and discussions between developers and clients to ensure they are retained forever, referenced by code changes and indexed for searchability.
 
 # Process
 
