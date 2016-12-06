@@ -3,6 +3,7 @@
   * [[Issue Types]]
   * [[Workflow]]
 * [[Develop]]
+  * [[Remote Debug iPad]]
 * [[Prepare for Release]]
 * [[Package]]
 * [[Deploy]]
