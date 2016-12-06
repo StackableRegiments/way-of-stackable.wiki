@@ -1,4 +1,4 @@
-SSH to the dedicated internal build server.
+SSH to the dedicated internal build server, then:
 
     $ cd analyticalmetlx-release
     $ git pull
