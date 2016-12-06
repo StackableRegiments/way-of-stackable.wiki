@@ -1,5 +1,7 @@
 SSH to the target server.
 
+# Deploy Artifact
+
 Download the new artifact:
 
     $ sudo -i
@@ -15,3 +17,10 @@ Restart the server with the new artifact (and configuration if updated):
 
     $ /srv/init.d/restart
     
+# Verify Deployment
+
+    $ tail -f /srv/jetty/logs/<<yyyy_mm_dd>>.stderrout.log
+
+Confirm that the last line is **Started @<<duration>>ms**.
+
+Check the build number at **<<environment>>.stackableregiments.com/about**.
