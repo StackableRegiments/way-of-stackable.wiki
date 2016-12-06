@@ -7,4 +7,5 @@
 * [[Prepare for Release]]
 * [[Package]]
 * [[Deploy]]
+* [[Release]]
 * [[Support]]
