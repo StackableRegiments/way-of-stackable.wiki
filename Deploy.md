@@ -1,6 +1,6 @@
 # Overview
 
-Put new code and/or config onto a target server.
+Transfer a deployable artifact onto a target server.  Optionally update application configuration.
 
 # Process
 
