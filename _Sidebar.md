@@ -3,7 +3,7 @@
   * [[Issue Types]]
   * [[Workflow]]
 * [[Branching Model]]
-* [[Software Development Life Cycle]]
+* [[SDLC]]
   * [[Develop]]
     * [[Remote Debug iPad]]
   * [[Prepare for Release]]
