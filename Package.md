@@ -1,6 +1,6 @@
 # Overview
 
-Create a deployable artifact for a version.
+Create a deployable artifact for a release version.
 
 # Process
 
