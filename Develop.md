@@ -1,4 +1,6 @@
-This is the process of modifying code to add a new feature, fix a bug or make an improvement.
+# Overview
+
+Modifying code to add a new feature, fix a bug or make an improvement.
 
 # Process
 
