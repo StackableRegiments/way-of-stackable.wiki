@@ -7,3 +7,5 @@ We use a variety of online tools to ensure that:
 - the correct code is deployed to each environment (Amazon S3).
 
 Use the links in the sidebar to drill down into our process.
+
+**Note**: Substitution variables in documentation are denoted by square brackets (eg **[filename].txt**).
