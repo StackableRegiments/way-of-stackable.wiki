@@ -1,4 +1,4 @@
-1. Login to admin.google.com.
+1. Login to https://admin.google.com.
 2. Domains.
 3. Add / remove domains.
 4. Advanced DNS settings.
