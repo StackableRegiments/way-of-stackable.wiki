@@ -12,4 +12,4 @@
   * [[Release]]
 * [[Test]]
 * Support
-  * [[DNS]]
+  * [[DNS Admin]]
