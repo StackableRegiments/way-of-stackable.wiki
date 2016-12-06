@@ -3,7 +3,7 @@
   * [[Issue Types]]
   * [[Workflow]]
 * [[Develop]]
-* [[Build]]
+* [[Prepare for Release]]
 * [[Package]]
 * [[Deploy]]
 * [[Support]]
