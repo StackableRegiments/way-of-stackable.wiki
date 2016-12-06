@@ -1,6 +1,6 @@
 # Overview
 
-Modifying code to add a new feature, fix a bug or make an improvement.
+Modify the codebase to add a new feature, fix a bug or make an improvement.
 
 # Process
 
