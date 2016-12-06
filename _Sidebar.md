@@ -10,4 +10,5 @@
   * [[Package]]
   * [[Deploy]]
   * [[Release]]
-  * [[Support]]
+* [[Test]]
+* [[Support]]
