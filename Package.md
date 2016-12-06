@@ -1,3 +1,9 @@
+# Overview
+
+Create a deployable artifact for a version.
+
+# Process
+
 SSH to the dedicated internal build server, then:
 
     $ cd analyticalmetlx-release
