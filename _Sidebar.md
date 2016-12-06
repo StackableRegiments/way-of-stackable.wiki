@@ -1,5 +1,5 @@
 [[Home]]
-* [[Specify]]
+* [[Requirements]]
   * [[Issue Types]]
   * [[Workflow]]
 * [[Branching Model]]
