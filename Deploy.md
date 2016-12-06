@@ -1,3 +1,5 @@
+This is the process of getting new code onto a target server.
+
 SSH to the target server.
 
 # Deploy Artifact
