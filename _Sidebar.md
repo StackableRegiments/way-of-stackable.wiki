@@ -2,6 +2,7 @@
 * [[Specify]]
   * [[Issue Types]]
   * [[Workflow]]
+* [[Git Branching Model]]
 * [[Develop]]
   * [[Remote Debug iPad]]
 * [[Prepare for Release]]
