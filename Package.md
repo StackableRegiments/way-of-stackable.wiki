@@ -3,7 +3,7 @@ SSH to the dedicated internal build server.
     $ cd analyticalmetlx-release
     $ git pull
 
-Verify that the release tag is present in the working copy.
+Verify that the release tag is present in the working copy, then:
 
     $ ./package.sh
 
