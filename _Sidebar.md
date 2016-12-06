@@ -1,5 +1,5 @@
 [[Home]]
-* [[Require]]
+* [[Specify]]
   * [[Issue Types]]
   * [[Workflow]]
 * [[Develop]]
