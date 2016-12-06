@@ -2,7 +2,7 @@ SSH to the target server.
 
 # Deploy Artifact
 
-Download the new artifact (using gitId from [[Prepare for Release]] step):
+Download the new artifact (using gitId from [[Package]] step):
 
     $ sudo -i
     $ cd /srv/jetty/apps
