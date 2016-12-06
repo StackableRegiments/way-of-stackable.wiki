@@ -1,3 +1,9 @@
+# Overview
+
+Creating a release from one-to-many issues and versioning it in the form: **[major].[minor].[build]** (guided by [Semantic Versioning](http://semver.org)).
+
+# Process
+
 **Git**: Merge required feature branches into *release* branch.
 
 **Jira**: Transition issues to **Merged to /release**.
@@ -22,4 +28,4 @@ Update **src/main/resources/release-notes** to contain the new version and a sum
 
 **Git**: Commit.
 
-**Git**: Tag with the version number.
+**Git**: Tag with the version number.  *It is bad practice to move an existing tag.  If a version needs rebuilding, increment the build component of the version instead.*
