@@ -1,4 +1,8 @@
-This is the process of getting new code onto a target server.
+# Overview
+
+Put new code and/or config onto a target server.
+
+# Process
 
 SSH to the target server.
 
