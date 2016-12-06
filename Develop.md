@@ -1,3 +1,7 @@
+This is the process of modifying code to add a new feature, fix a bug or make an improvement.
+
+# Process
+
 A Jira issue should be created before any Development takes place, capturing the feature specification or bug report.  This ensures that requirements are captured in a single place, stores conversation around the development, and tracks progress and workflow towards release.
 
 Every feature/bugfix should be developed on a separate Git branch (feature branch) named with the JiraID (eg **feature/METL-123**).  This ensures that releases can be assembled from individual items, and that if an item is no longer required, or fails testing, the release can be recreated from the original items without the undesirable item.
