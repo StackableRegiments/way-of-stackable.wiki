@@ -11,7 +11,7 @@
   * [[Deploy]]
   * [[Release]]
 * [[Test]]
-* Support
+* Operations
   * [[DNS Admin]]
   * MeTL
     * [[Endpoints]]
