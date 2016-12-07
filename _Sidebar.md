@@ -15,4 +15,4 @@
   * [[DNS Admin]]
   * MeTL
     * [[Endpoints]]
-    * [[Configure Exclusions]]
+    * [[Configuration]]
