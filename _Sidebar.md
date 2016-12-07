@@ -13,3 +13,6 @@
 * [[Test]]
 * Support
   * [[DNS Admin]]
+  * MeTL
+    * [[Endpoints]]
+    * [[Configure Exclusions]]
