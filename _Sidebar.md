@@ -6,6 +6,7 @@
 * SDLC
   * [[Develop]]
     * [[Remote Debug iPad]]
+  * [[Document]]
   * [[Prepare for Release]]
   * [[Package]]
   * [[Deploy]]
