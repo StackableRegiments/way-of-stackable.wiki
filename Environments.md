@@ -13,5 +13,5 @@ Future | test | Stackable | | [future.stackableregiments.com](https://d2l-metl-t
 Name | Role | Owner | URL
 --- | --- | --- | ---
 MeTL -> Whiteboard | redirector | SLU | [metl.saintleo.edu](https://metl.saintleo.edu)
-Quacker | monitor | Stackable | [quacker.stackableregiments.com](https://quacker.stackableregiments.com)
 MeTL Website | redirector | Stackable | [metl.stackableregiments.com](https://metl.stackableregiments.com)
+Quacker | monitor | Stackable | [quacker.stackableregiments.com](https://quacker.stackableregiments.com)
