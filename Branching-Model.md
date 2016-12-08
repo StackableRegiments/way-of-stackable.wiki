@@ -2,6 +2,8 @@
 
 Features should always be developed on their own feature branch, which should be named according to the JiraID for the feature (eg **[METL-123]**).  Multiple related features, and subtasks of the main feature, may share the same branch.
 
+Feature branches are always created from **master**.
+
 Feature branches are deleted once they have been deployed to production.
 
 # Release
