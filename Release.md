@@ -17,3 +17,5 @@ After successful deployment, update relevant systems and notify users.
 **Git**: merge **release** into **master**.
 
 **Git**: delete feature branches for deployed issues.
+
+**Jira**: release and add a release date to the version.
