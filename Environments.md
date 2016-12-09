@@ -2,12 +2,21 @@
 
 ## Saint Leo University
 
-Name | Role | Instance | URL | Note
---- | --- | --- | --- | ---
-SLU Prod | prod | slu-prd-aurora | [whiteboard.saintleo.edu](https://whiteboard.saintleo.edu) | Current stack
-MeTL -> Whiteboard | redirector | metl to whiteboard redirector | [metl.saintleo.edu](https://metl.saintleo.edu) | Apache redirector: metl.saintleo.edu to whiteboard.lionsshare.saintleo.edu
-Dev MeTL | prod (alpha) | devmetl.saintleo.edu | [devmetl.saintleo.edu:8443](https://devmetl.saintleo.edu:8443) | SLU alpha group's prod server
-D2L Test | test | d2l-metl-test | [d2l-metl-test.stackableregiments.com](https://d2l-metl-test.stackableregiments.com) | Current test
+### Production 
+
+#### SLU Prod (slu-prd-aurora) @ [whiteboard.saintleo.edu](https://whiteboard.saintleo.edu)
+Current production environment.
+
+#### MeTL -> Whiteboard (metl to whiteboard redirector) @ [metl.saintleo.edu](https://metl.saintleo.edu)
+Apache redirector from metl.saintleo.edu to whiteboard.lionsshare.saintleo.edu.
+
+#### Dev MeTL (devmetl.saintleo.edu) @ [devmetl.saintleo.edu:8443](https://devmetl.saintleo.edu:8443)
+SLU alpha group's prod server
+
+### Test
+
+#### D2L Test (d2l-metl-test) @ [d2l-metl-test.stackableregiments.com](https://d2l-metl-test.stackableregiments.com) 
+Current test environment.
 
 ## Other (no support contract)
 
