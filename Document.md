@@ -15,6 +15,10 @@ GitHub Pages uses Jekyll to convert Markdown into HTML, and this can be emulated
     gem install minima
     gem install jekyll-feed
 
+To run a local Jekyll server on port 4000 that watches for changed files:
+
+    ./jekyll.sh
+
 ### Gem install failure
 
 If you get a [Gem install failure](https://gist.github.com/luislavena/f064211759ee0f806c88#gistcomment-1917478):
