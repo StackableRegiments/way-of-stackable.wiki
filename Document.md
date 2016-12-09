@@ -5,3 +5,23 @@ New features, or changes to existing features, should be documented by the devel
 # Process
 
 The [MeTL Website](https://stackableregiments.github.io/analyticalmetlx) is authored in a combination of Markdown and HTML, and served by GitHub Pages (from the **/docs** directory in the **master** repo).
+
+## Local Jekyll
+
+GitHub Pages uses Jekyll to convert Markdown into HTML, and this can be emulated locally.
+
+From https://gist.github.com/luislavena/f064211759ee0f806c88#gistcomment-1917478
+
+SSL_connect returned=1 errno=0 state=SSLv3 read server certificate B: certificate verify failed
+This error is produced by changes in rubygems.org infrastructure, please keep reading to better understand it.
+
+1. Download rubygems_update version 2.6.8 (latest version at this time)
+2. Install rubygems_update: gem install rubygems-update-2.6.8.gem
+3. Run it update_rubygems --no-ri --no-rdoc
+4. Make sure gem -v returns version 2.6.8
+5. [Optional] Uninstall rubygems_update: gem uninstall rubygems-update -x
+
+gem install jekyll
+gem install bundler
+gem install minima
+gem install jekyll-feed
