@@ -14,7 +14,7 @@
 * [[Test]]
 * Operations
   * [[AWS]]
-  ** [[Environments]]
+    * [[Environments]]
   * [[DNS Admin]]
   * MeTL
     * [[Endpoints]]
