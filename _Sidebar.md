@@ -13,8 +13,8 @@
   * [[Release]]
 * [[Test]]
 * Operations
-  * [[Amazon Web Services (AWS)]]
-  * [[Environments]]
+  * [[AWS]]
+  ** [[Environments]]
   * [[DNS Admin]]
   * MeTL
     * [[Endpoints]]
