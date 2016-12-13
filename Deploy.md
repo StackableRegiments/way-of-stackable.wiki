@@ -4,7 +4,7 @@ Transfer a deployable artifact onto a target server.  Optionally update applicat
 
 # Process
 
-Start the build server and bastion jumpbox.  Login to the jumpbox.  SSH to the target server.
+Start the bastion jumpbox.  Login to the jumpbox.  SSH to the target server.
 
 ## Deploy Artifact
 
@@ -30,3 +30,5 @@ Restart the server with the new artifact (and configuration if updated):
 Confirm that the last line is **Started @[duration]ms**.
 
 Check the build number at **[environment].stackableregiments.com/about**.
+
+Stop the bastion jumpbox.
