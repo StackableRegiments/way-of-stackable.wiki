@@ -55,8 +55,8 @@ Demo of future capabilities, from `future` git branch.
 
 ### Operations
 
-#### Bastion Jumpboxes (*jumpbox-<name>*)
-One per operational user.  The only boxes that accept external SSH.
+#### Bastion Jumpboxes (*jumpbox-[name]*)
+Used as a bridge to other servers.  Disabled when not in use.
 
 #### Build (*build*)
 Internal build server, for producing deployable artifacts.  Disabled when not in use.
