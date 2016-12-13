@@ -17,6 +17,8 @@
     * [[Bastion Jumpbox]]
     * [[Environments]]
   * [[DNS Admin]]
-  * MeTL
+  * [[MeTL]]
     * [[Endpoints]]
+    * [[Configuration]]
+  * [[Quacker]]
     * [[Configuration]]
