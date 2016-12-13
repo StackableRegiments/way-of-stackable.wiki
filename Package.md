@@ -23,4 +23,4 @@ Verify that the release tag is present in the working copy, then:
 
 The deployable artifact (war) is created with a filename containing the gitId of the version it was built from (eg **metlx-[gitId].war**).  It is uploaded to stackable-artifacts in Amazon S3 storage.
 
-Stop the internal build server.
+Stop the internal build server.  Stop the bastion jumpbox (unless deploying immediately).
