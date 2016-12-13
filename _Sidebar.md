@@ -19,6 +19,6 @@
   * [[DNS Admin]]
   * [[MeTL]]
     * [[Endpoints]]
-    * [[Configuration]]
+    * [[MeTL Configuration]]
   * [[Quacker]]
-    * [[Configuration]]
+    * [[Quacker Configuration]]
