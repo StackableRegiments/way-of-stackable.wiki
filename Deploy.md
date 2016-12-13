@@ -4,7 +4,7 @@ Transfer a deployable artifact onto a target server.  Optionally update applicat
 
 # Process
 
-SSH to the target server.
+Start the build server and bastion jumpbox.  Login to the jumpbox.  SSH to the target server.
 
 ## Deploy Artifact
 
