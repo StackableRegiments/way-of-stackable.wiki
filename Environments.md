@@ -40,7 +40,7 @@ Web client and C# stack for 2014 version.
 ### Production
 
 #### Quacker (*quacker*) @ [quacker.stackableregiments.com](https://quacker.stackableregiments.com)
-Monitors and alerts over other systems.
+Component endpoint monitoring via many protocols.  Status visible via HTML.  Alerts sent via email and SMS.
 
 #### MeTL Website redirector (*MeTL Website redirector*) @ [metl.stackableregiments.com](https://metl.stackableregiments.com)
 Apache redirector: metl.stackableregiments.com to stackableregiments.github.io/analyticalmetlx
@@ -59,7 +59,10 @@ Demo of future capabilities, from `future` git branch.
 One per operational user.  The only boxes that accept external SSH.
 
 #### Build (*build*)
-Internal build server, for producing deployable artifacts.
+Internal build server, for producing deployable artifacts.  Disabled when not in use.
+
+#### Tsung (*tsung*)
+Load tester.  Disabled when not in use.
 
 ### Deprecated
 
