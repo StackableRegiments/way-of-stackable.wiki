@@ -14,6 +14,7 @@
 * [[Test]]
 * Operations
   * [[AWS]]
+    * [[Bastion Jumpbox]]
     * [[Environments]]
   * [[DNS Admin]]
   * MeTL
