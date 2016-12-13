@@ -8,6 +8,10 @@ Amazon Web Services should be used with multi-factor authentication (MFA) using 
 
 MeTL currently uses the North Virginia region.
 
+## Elastic Compute Cloud (EC2)
+
+See [[Environments]].
+
 ## Relational Database Service (RDS)
 
 MeTL uses Aurora which is a MySQL fork.
