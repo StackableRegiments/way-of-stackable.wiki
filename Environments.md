@@ -35,7 +35,7 @@ Current production environment for non-SLU clients (no support contract).
 #### Demo (*demo*) @ [demo.stackableregiments.com](https://demo.stackableregiments.com)
 Web client and C# stack for 2014 version.
 
-## Stackable
+## Stackable Regiments
 
 ### Production
 
