@@ -4,10 +4,18 @@ Create a deployable artifact for a release version.
 
 # Process
 
-SSH to the dedicated internal build server, then:
+Start the build server and bastion jumpbox. Login to the jumpbox. SSH to the internal build server.
+
+Update the git working copy.
 
     $ cd analyticalmetlx-release
     $ git pull
+
+**Note:** `sbt.sh` has been locally modified to specify the java version explicitly.  If this file has changed in git, then ensure that the locally modified version is restored:
+
+    $ git stash
+    $ git pull
+    $ git stash pop
 
 Verify that the release tag is present in the working copy, then:
 
