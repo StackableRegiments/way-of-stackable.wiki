@@ -5,7 +5,7 @@
 * [[Branching Model]]
 * SDLC
   * [[Develop]]
-    * [[Remote Debug iPad]]
+    * [[Debug iPad Remotely]]
   * [[Document]]
   * [[Prepare for Release]]
   * [[Package]]
