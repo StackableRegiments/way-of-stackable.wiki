@@ -2,7 +2,7 @@
 
 Make the change in the [quacker-config](https://github.com/StackableRegiments/quacker-config) git repo.
 
-Start bastion jumpbox instance.
+Start the bastion jumpbox.
 
 SSH to quacker.
 
@@ -11,4 +11,4 @@ SSH to quacker.
 
 [Reload Quacker Config](https://quacker.stackableregiments.com/reloadXml).
 
-Stop jumpbox instance.
+Stop the bastion jumpbox.
