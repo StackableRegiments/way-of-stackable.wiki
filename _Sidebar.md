@@ -20,5 +20,6 @@
   * [[MeTL]]
     * [[Endpoints]]
     * [[MeTL Config]]
+    * [[SLU Groups]]
   * [[Quacker]]
     * [[Quacker Config]]
