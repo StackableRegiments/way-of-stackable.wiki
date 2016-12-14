@@ -23,3 +23,4 @@
     * [[SLU Groups]]
   * [[Quacker]]
     * [[Quacker Config]]
+    * [[Quacker Deploy]]
