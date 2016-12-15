@@ -6,6 +6,10 @@ New features, or changes to existing features, should be documented by the devel
 
 The [MeTL Website](https://stackableregiments.github.io/analyticalmetlx) is authored in a combination of Markdown and HTML, and served by GitHub Pages (from the **/docs** directory in the **master** repo).
 
+## Consistency
+
+When adding a new page, consider adding it to `/sitemap.xml` for Google Search indexing, and to `/_includes/nav.html` or `/_includes/nav-guide.html` as appropriate.
+
 ## Local Jekyll
 
 GitHub Pages uses Jekyll to convert Markdown into HTML, and this can be emulated locally.
