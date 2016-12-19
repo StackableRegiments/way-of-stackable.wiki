@@ -3,7 +3,7 @@
   * [[Issue Types]]
   * [[Workflow]]
 * [[Branching Model]]
-* SDLC
+* MeTL SDLC
   * [[Develop]]
     * [[Debug iPad Remotely]]
   * [[Document]]
