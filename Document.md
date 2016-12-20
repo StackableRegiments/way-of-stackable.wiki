@@ -19,6 +19,8 @@ GitHub Pages uses Jekyll to convert Markdown into HTML, and this can be emulated
     gem install minima
     gem install jekyll-feed
     gem install public_suffix
+    gem install addressable
+    gem install kramdown
 
     bundle install
 
