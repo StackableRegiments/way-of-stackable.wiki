@@ -6,7 +6,7 @@ After successful deployment, update relevant systems and notify users.
 
 ### Deployment to Test
 
-**Email**: notify affected users of deployment to test, and scheduled deployment to production of the same version.
+**Email**: notify affected users of deployment to test, and schedule deployment to production for the same version.
 
 ### Deployment to Production
 
