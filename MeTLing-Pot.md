@@ -2,13 +2,13 @@ MeTLing Pot is a data store of events emitted by other systems (most notably MeT
 
 ## MeTL Events
 
-Action | Note
+MeTL action | MeTLing Pot receives
 --- | ---
 Join Conversation | Join event
 Leave Conversation | Leave event
-Text on Canvas | Text
-Ink on Canvas | Text from ink
-Image on Canvas | Text from image
+Text on Canvas | Text entered
+Ink on Canvas | Text analysed from ink
+Image on Canvas | Text analysed from image
 
 ## Search MeTLing Pot
 
