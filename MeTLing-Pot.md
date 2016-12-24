@@ -1,5 +1,15 @@
 MeTLing Pot is a data store of events emitted by other systems (most notably MeTL).
 
+## MeTL Events
+
+Action | Note
+--- | ---
+Join Conversation | Join event
+Leave Conversation | Leave event
+Text | Text
+Ink | Text from ink
+Image | Text from image
+
 ## Search MeTLing Pot
 
 1. Login to AWS
@@ -15,11 +25,3 @@ MeTLing Pot is a data store of events emitted by other systems (most notably MeT
            "source":["canvasContentChunkAnalyzer","metlRoom","metlActor"]
        }
     }
-
-Action | Note
---- | ---
-Join Conversation | Join event
-Leave Conversation | Leave event
-Text | Text
-Ink | Text from ink
-Image | Text from image
