@@ -6,9 +6,9 @@ Action | Note
 --- | ---
 Join Conversation | Join event
 Leave Conversation | Leave event
-Text | Text
-Ink | Text from ink
-Image | Text from image
+Text on Canvas | Text
+Ink on Canvas | Text from ink
+Image on Canvas | Text from image
 
 ## Search MeTLing Pot
 
@@ -17,7 +17,9 @@ Image | Text from image
 3. Go to Functions
 4. Select the searchMeTLingPot function
 5. Actions | Configure test event
-    
+
+Enter the following query:
+
     {
       "before":9999999999999,
       "after":0,
