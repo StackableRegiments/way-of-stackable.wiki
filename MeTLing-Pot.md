@@ -22,7 +22,7 @@ Enter the following query:
 
     {
       "before":9999999999999,
-      "after":1482551459597,
+      "after":1482551459596,
       "query":{
         "source":["canvasContentChunkAnalyzer","metlRoom","metlActor"]
       }
