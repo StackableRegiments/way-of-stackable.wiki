@@ -21,6 +21,7 @@
     * [[Endpoints]]
     * [[MeTL Config]]
     * [[SLU Groups]]
+    * [[MeTLing Pot]]
   * [[Quacker]]
     * [[Quacker Config]]
     * [[Quacker Deploy]]
