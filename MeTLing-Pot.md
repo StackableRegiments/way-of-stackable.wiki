@@ -19,9 +19,9 @@ Image | Text from image
 5. Actions | Configure test event
     
     {
-       "before":9999999999999,
-       "after":0,
-       "query":{
-           "source":["canvasContentChunkAnalyzer","metlRoom","metlActor"]
-       }
+      "before":9999999999999,
+      "after":0,
+      "query":{
+        "source":["canvasContentChunkAnalyzer","metlRoom","metlActor"]
+      }
     }
