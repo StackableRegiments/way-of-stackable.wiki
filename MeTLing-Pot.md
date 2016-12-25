@@ -42,15 +42,20 @@ JSON PUT -> Lambda -> JSON result
 
 #### API Key
 
+From usage plan.
+
 1. Application Services | API Keys
 2. Actions | Create API key
-3. API Key | Show ([apiKey])
+3. API Key | Show (`[apiKey]`)
 
-#### Access Key
+#### AccessKey / SecretKey
+
+From IAM user.
 
 1. Security, Identity and Compliance | IAM
 2. Add User
 3. Add to Group: metlingPotAccess
+
 ### Postman
 
 1. Import
@@ -67,7 +72,7 @@ Add header:
 
 Name | Value
 --- | ---
-AccessKey | ``
-
+AccessKey | `[accessKey]`
+SecretKey | `[secretKey]`
 AWS Region | `us-east-1`
 Service name | `execute-api`
