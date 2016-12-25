@@ -27,3 +27,47 @@ Enter the following query:
         "source":["canvasContentChunkAnalyzer","metlRoom","metlActor"]
       }
     }
+
+## API Gateway
+
+JSON PUT -> Lambda -> JSON result
+
+### AWS
+
+#### API Gateway
+
+1. Application Services | API Gateway
+2. MeTLingPotInputItem | Stages | [future]
+3. Export | Export as Swagger + Postman Extensions (JSON)
+
+#### API Key
+
+1. Application Services | API Keys
+2. Actions | Create API key
+3. API Key | Show ([apiKey])
+
+#### Access Key
+
+1. Security, Identity and Compliance | IAM
+2. Add User
+3. Add to Group: metlingPotAccess
+### Postman
+
+1. Import
+2. Browse to exported JSON
+3. MetlingPotInputItem | smartgroups
+
+#### Headers
+
+Add header:
+
+    x-api-key = [apiKey]
+
+#### Authorisation
+
+Name | Value
+--- | ---
+AccessKey | ``
+
+AWS Region | `us-east-1`
+Service name | `execute-api`
