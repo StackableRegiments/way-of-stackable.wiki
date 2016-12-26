@@ -16,6 +16,7 @@
   * [[AWS]]
     * [[Bastion Jumpbox]]
     * [[Environments]]
+    * [[AMI]]
   * [[DNS Admin]]
   * [[MeTL]]
     * [[Endpoints]]
