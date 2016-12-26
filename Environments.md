@@ -13,7 +13,7 @@ Apache redirector from metl.saintleo.edu to whiteboard.lionsshare.saintleo.edu.
 #### Dev MeTL (*devmetl.saintleo.edu*) @ [devmetl.saintleo.edu:8443](https://devmetl.saintleo.edu:8443)
 SLU alpha group's prod server.  Contains data from 2014.
 
-#### C# client host (*setup & installers*)
+#### C# client host (*setup & installers*) @ [setup.stackableregiments.com/windowsClients/sluBeta](http://setup.stackableregiments.com/windowsClients/sluBeta)
 SLU alpha group's host for distributing the C# client.
 
 ### Test
@@ -34,6 +34,11 @@ Current production environment for non-SLU clients (no support contract).
 
 #### Demo (*demo*) @ [demo.stackableregiments.com](https://demo.stackableregiments.com)
 Web client and C# stack for 2014 version.
+
+### Staging
+
+#### C# client host (*setup-staging*) @ ip address only
+Test host for distributing the C# client.
 
 ## Stackable Regiments
 
@@ -69,6 +74,5 @@ Load tester.  Disabled when not in use.
 - MemoryTestBuild
 - metl-importTest
 - MigratorDedicatedDisk
-- setup-staging
 - tsung
 - upgradedSecurityJetty
