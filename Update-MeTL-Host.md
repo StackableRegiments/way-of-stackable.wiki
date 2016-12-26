@@ -46,7 +46,7 @@ Create new jetty directory.
 Repoint `jetty` symlink.
 
     $ rm jetty
-    $ ln -s jetty jetty-[version]
+    $ ln -s jetty-[version] jetty
 
 Stop Jetty.
 
