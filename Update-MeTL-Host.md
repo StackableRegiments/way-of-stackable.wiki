@@ -21,6 +21,8 @@ If there were any kernel updates:
 
 ## Upgrade Jetty
 
+Login to MeTL server.
+
 Download new version of jetty.
 
     $ wget https://[jetty-url]
@@ -45,3 +47,22 @@ Repoint `jetty` symlink.
 
     $ rm jetty
     $ ln -s jetty jetty-[version]
+
+Stop Jetty.
+
+    $ ps -aux | grep java
+
+Find [pid].
+
+    $ kill [pid]
+
+Restart Jetty.
+
+    $ sudo /srv/init.d/jetty restart
+
+
+## Restart Failure
+
+Diagnose.
+
+    $ tail -f /var/log/jetty.err
