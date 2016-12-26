@@ -19,4 +19,24 @@ If there were any kernel updates:
 
 ## Upgrade Java
 
+## Upgrade Jetty
 
+Download new version of jetty.
+
+    $ wget https://[jetty-url]
+    $ tar -xvf jetty-[version]
+
+Create new jetty directory.
+
+    $ cd /srv
+    $ sudo mv ~/jetty-[version] .
+    $ sudo cp jetty/appConf jetty-[version]
+    $ sudo cp jetty/apps jetty-[version]
+    $ sudo cp jetty/webapps/context.xml jetty-[version]/webapps
+    $ sudo mkdir jetty-[version]/temp
+    $ chown -R metl:games jetty-[version] 
+    
+Repoint `jetty` symlink.
+
+    $ rm jetty
+    $ ln -s jetty jetty-[version]
