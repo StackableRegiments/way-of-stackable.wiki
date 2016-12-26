@@ -32,8 +32,13 @@ Create new jetty directory.
     $ sudo mv ~/jetty-[version] .
     $ sudo cp jetty/appConf jetty-[version]
     $ sudo cp jetty/apps jetty-[version]
+    $ sudo cp jetty-[version]/webapps/context.xml jetty-[version]/webapps/context.xml.bak
     $ sudo cp jetty/webapps/context.xml jetty-[version]/webapps
-    $ sudo mkdir jetty-[version]/temp
+    $ sudo cp jetty-[version]/start.ini jetty-[version]/start.ini.bak
+    $ sudo cp jetty/start.ini jetty-[version]
+    $ sudo cp jetty-[version]/etc jetty-[version]/etc.bak
+    $ sudo cp jetty/etc jetty-[version]
+    $ sudo mkdir jetty-[version]/tmp
     $ chown -R metl:games jetty-[version] 
     
 Repoint `jetty` symlink.
