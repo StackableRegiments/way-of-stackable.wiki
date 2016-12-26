@@ -22,6 +22,7 @@
     * [[Endpoints]]
     * [[MeTL Config]]
     * [[SLU Groups]]
+    * [[Update MeTL Host]]
   * [[MeTLing Pot]]
   * [[Quacker]]
     * [[Quacker Config]]
