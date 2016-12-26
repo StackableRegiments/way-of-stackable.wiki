@@ -19,6 +19,12 @@ If there were any kernel updates:
 
 ## Upgrade Java
 
+Download new version of Java (locally then upload to server).
+
+    $ tar -xvf jdk-[version]
+    $ cd /srv
+    $ sudo mv  ~/jdk-[version] .
+
 ## Upgrade Jetty
 
 Login to MeTL server.
@@ -59,7 +65,6 @@ Find [pid].
 Restart Jetty.
 
     $ sudo /srv/init.d/jetty restart
-
 
 ## Restart Failure
 
