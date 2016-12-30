@@ -8,7 +8,9 @@ Join Conversation | Join event
 Leave Conversation | Leave event
 Text on Canvas | Text entered
 Ink on Canvas | Text analysed from ink
-Image on Canvas | Text analysed from image
+Image on Canvas | Text analysed from image, classifications attributed to image
+Grade awarded | Grade
+Poll answered | Choice
 
 ## Search MeTLing Pot
 
