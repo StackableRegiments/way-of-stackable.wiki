@@ -26,7 +26,19 @@ Update the build number in both **src/main/resources/version** and **build.sbt**
 
 Update **src/main/resources/release-notes** to contain the new version and a summary of the issues in the release.
 
-Ensure that html files are importing minified javascript. Should be `<script src="static/js/min/conversationSearch.js"></script>` not `<script src="static/js/conversationSearch.js"></script>`. Check `admin.html`, `board.html`, `clientSidePrintConversation.html`, `conversations.html`, `conversationSearch.html`, `dashboard.html`, `editConversation.html`, `enterprise.html`, `mobile.html, `remotePluginConversationChooser.html`.
+Ensure that html files are importing minified javascript (should be `<script src="static/js/min/conversationSearch.js"></script>` not `<script src="static/js/conversationSearch.js"></script>`). 
+
+Check: 
+- `admin.html`
+- `board.html`
+- `clientSidePrintConversation.html`
+- `conversations.html`
+- `conversationSearch.html`
+- `dashboard.html`
+- `editConversation.html`
+- `enterprise.html`
+- `mobile.html
+- `remotePluginConversationChooser.html`.
 
 **Git**: Commit.
 
