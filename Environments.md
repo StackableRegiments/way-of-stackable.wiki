@@ -4,21 +4,21 @@
 
 ### Production 
 
-#### SLU Prod (*slu-prd-aurora*) @ [whiteboard.saintleo.edu](https://whiteboard.saintleo.edu)
+#### SLU Prod (*metl-prod-slu (slu-prd-aurora)*) @ [whiteboard.saintleo.edu](https://whiteboard.saintleo.edu)
 Current production environment.
 
-#### MeTL -> Whiteboard (*metl to whiteboard redirector*) @ [metl.saintleo.edu](https://metl.saintleo.edu)
+#### MeTL -> Whiteboard (*metl-redirector-prod-slu*) @ [metl.saintleo.edu](https://metl.saintleo.edu)
 Apache redirector from metl.saintleo.edu to whiteboard.lionsshare.saintleo.edu.
 
-#### Dev MeTL (*devmetl.saintleo.edu*) @ [devmetl.saintleo.edu:8443](https://devmetl.saintleo.edu:8443)
+#### Dev MeTL (*metl2011-server-slu (devmetl.saintleo.edu)*) @ [devmetl.saintleo.edu:8443](https://devmetl.saintleo.edu:8443)
 SLU alpha group's prod server.  Contains data from 2014.
 
-#### C# client host (*setup & installers*) @ [setup.stackableregiments.com/windowsClients/sluBeta](http://setup.stackableregiments.com/windowsClients/sluBeta)
+#### C# client host (*metl2011-setup-prod-slu (setup & installers)*) @ [setup.stackableregiments.com/windowsClients/sluBeta](http://setup.stackableregiments.com/windowsClients/sluBeta)
 SLU alpha group's host for distributing the C# client.
 
 ### Test
 
-#### D2L Test (*d2l-metl-test*) @ [d2l-metl-test.stackableregiments.com](https://d2l-metl-test.stackableregiments.com) 
+#### D2L Test (*metl-test-slu (d2l-metl-test)*) @ [d2l-metl-test.stackableregiments.com](https://d2l-metl-test.stackableregiments.com) 
 Current test environment.
 
 ### Deprecated
@@ -29,15 +29,15 @@ Current test environment.
 
 ### Production
 
-#### Training (*training*) @ [training.stackableregiments.com](https://training.stackableregiments.com)
+#### Training (*metl-training*) @ [training.stackableregiments.com](https://training.stackableregiments.com)
 Current production environment for non-SLU clients (no support contract).
 
-#### Demo (*demo*) @ [demo.stackableregiments.com](https://demo.stackableregiments.com)
+#### Demo (*metl2011-demo*) @ [demo.stackableregiments.com](https://demo.stackableregiments.com)
 Web client and C# stack for 2014 version.
 
 ### Staging
 
-#### C# client host (*setup-staging*) @ ip address only
+#### C# client host (*metl2011-setup-staging*) @ ip address only
 Test host for distributing the C# client.
 
 ## Stackable Regiments
@@ -47,15 +47,15 @@ Test host for distributing the C# client.
 #### Quacker (*quacker*) @ [quacker.stackableregiments.com](https://quacker.stackableregiments.com)
 Component endpoint monitoring via many protocols.  Status visible via HTML.  Alerts sent via email and SMS.
 
-#### MeTL Website redirector (*MeTL Website redirector*) @ [metl.stackableregiments.com](https://metl.stackableregiments.com)
+#### MeTL Website redirector (*metl-redirector-website*) @ [metl.stackableregiments.com](https://metl.stackableregiments.com)
 Apache redirector: metl.stackableregiments.com to stackableregiments.github.io/analyticalmetlx
 
 ### Demo
 
-#### Symposium (*Symposium*) @ [symposium.stackableregiments.com](https://symposium.stackableregiments.com)
+#### Symposium (*metl-symposium*) @ [symposium.stackableregiments.com](https://symposium.stackableregiments.com)
 ???
 
-#### Future (*future*) @ [future.stackableregiments.com](https://future.stackableregiments.com)
+#### Future (*metl-future*) @ [future.stackableregiments.com](https://future.stackableregiments.com)
 Demo of future capabilities, from `future` git branch.
 
 ### Operations
@@ -74,5 +74,4 @@ Load tester.  Disabled when not in use.
 - MemoryTestBuild
 - metl-importTest
 - MigratorDedicatedDisk
-- tsung
 - upgradedSecurityJetty
