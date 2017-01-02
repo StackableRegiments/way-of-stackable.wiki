@@ -29,7 +29,7 @@ Current test environment.
 
 ### Production
 
-#### Training (*metl-training*) @ [training.stackableregiments.com](https://training.stackableregiments.com)
+#### Training (*metl-prod-training*) @ [training.stackableregiments.com](https://training.stackableregiments.com)
 Current production environment for non-SLU clients (no support contract).
 
 #### Demo (*metl2011-demo*) @ [demo.stackableregiments.com](https://demo.stackableregiments.com)
