@@ -3,7 +3,7 @@
 The currently logged-in user must have the impersonate power specified in [[Configuration]].
 
     /impersonate/metl%7cadmin
-    /deImpersonate/metl%7cadmin
+    /deImpersonate
 
 # Super User
 
