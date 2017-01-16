@@ -38,7 +38,7 @@ Check:
 - `editConversation.html`
 - `enterprise.html`
 - `mobile.html`
-- `remotePluginConversationChooser.html`.
+- `remotePluginConversationChooser.html`
 
 **Git**: Commit.
 
