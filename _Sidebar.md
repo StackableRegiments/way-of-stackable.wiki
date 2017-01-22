@@ -19,6 +19,7 @@
     * [[AMI]]
   * [[DNS Admin]]
   * [[MeTL]]
+    * [[Database]]
     * [[Endpoints]]
     * [[MeTL Config]]
     * [[SLU Groups]]
