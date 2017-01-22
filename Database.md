@@ -15,15 +15,15 @@
 
 ## Statistics
 
-* All conversations created
+### All conversations created
 
     > select count(*) from h2conversation where creation > UNIX_TIMESTAMP('20160801') * 1000;
 
-* Unique conversation creators
+### Unique conversation creators
 
     > select count(distinct author) from h2conversation where creation > UNIX_TIMESTAMP('20160801') * 1000;
 
-* Unique conversation contributors
+### Unique conversation contributors
 
     > select count(distinct author) from h2attendance where timestamp_c > UNIX_TIMESTAMP('20160801') * 1000;
 
