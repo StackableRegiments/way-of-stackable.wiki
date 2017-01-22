@@ -54,6 +54,7 @@
         ( select count(distinct author) from h2image where timestamp_c > (UNIX_TIMESTAMP('20160801') * 1000) )
       );
 
+**Incorrect - counts the same author multiple times for different stanza types** 
 or:
 
     > select count(a) from (
@@ -77,6 +78,7 @@ or:
         ( select count(distinct author) from h2quizresponse where timestamp_c > (UNIX_TIMESTAMP('20160801') * 1000) )
       );
 
+**Incorrect - counts the same author multiple times for different stanza types** 
 or:
 
     > select count(a) from (
