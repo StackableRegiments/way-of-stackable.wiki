@@ -2,7 +2,7 @@
 
 https://analytics.google.com/analytics/web
 
-## MeTL
+## MeTL Application
 
 MeTL reads the tracking ID from configuration.xml:
 
@@ -10,10 +10,18 @@ MeTL reads the tracking ID from configuration.xml:
 
 Each environment has a different tracking ID, which corresponds to a Google Analytics property.
 
-## Local Testing
+### Local Testing
 
 Use the *MeTL App - Dev* tracking ID: `UA-88641107-5`.  
 
 Update your local hosts file:
 
     127.0.0.1      dev.stackableregiments.com
+
+## MeTL Website
+
+The tracking ID is specified in `docs/config.yml`:
+
+    google_analytics: UA-88641107-1
+
+and included in the javascript at `docs/_includes/analytics.html`.
