@@ -24,4 +24,6 @@ The tracking ID is specified in `docs/config.yml`:
 
     google_analytics: UA-88641107-1
 
-and included in the javascript at `docs/_includes/analytics.html`.
+There is only one tracking ID, as there is only one non-development environment.
+
+It is included in the javascript at `docs/_includes/analytics.html`.
