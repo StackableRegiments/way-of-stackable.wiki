@@ -21,7 +21,7 @@ If any config needs to be updated:
 
 Restart the server with the new artifact (and configuration if updated):
 
-    $ /srv/init.d/restart
+    $ /srv/init.d/jetty restart
     
 ## Verify Deployment
 
