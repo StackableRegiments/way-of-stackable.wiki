@@ -36,7 +36,7 @@
 
     > select sum(
         ( select count(id) from h2ink where timestamp_c > (UNIX_TIMESTAMP('20160801') * 1000) ) +
-        ( select count(id) from h2text where timestamp_c > (UNIX_TIMESTAMP('20160801') * 1000) ) +
+        ( select count(id) from h2multiwordtext where timestamp_c > (UNIX_TIMESTAMP('20160801') * 1000) ) +
         ( select count(id) from h2image where timestamp_c > (UNIX_TIMESTAMP('20160801') * 1000) )
       );
 
@@ -48,7 +48,7 @@
 
     > select sum(
         ( select count(id) from h2ink where timestamp_c > (UNIX_TIMESTAMP('20160801') * 1000) ) +
-        ( select count(id) from h2text where timestamp_c > (UNIX_TIMESTAMP('20160801') * 1000) ) +
+        ( select count(id) from h2multiwordtext where timestamp_c > (UNIX_TIMESTAMP('20160801') * 1000) ) +
         ( select count(id) from h2image where timestamp_c > (UNIX_TIMESTAMP('20160801') * 1000) ) +
         ( select count(id) from h2quizresponse where timestamp_c > (UNIX_TIMESTAMP('20160801') * 1000) )
       );
@@ -59,7 +59,7 @@
 
     > select sum(
         ( select count(distinct author) from h2ink where timestamp_c > (UNIX_TIMESTAMP('20160801') * 1000) ) +
-        ( select count(distinct author) from h2text where timestamp_c > (UNIX_TIMESTAMP('20160801') * 1000) ) +
+        ( select count(distinct author) from h2multiwordtext where timestamp_c > (UNIX_TIMESTAMP('20160801') * 1000) ) +
         ( select count(distinct author) from h2image where timestamp_c > (UNIX_TIMESTAMP('20160801') * 1000) )
       );
 
@@ -68,7 +68,7 @@ or:
     > select count(a) from (
         select distinct author as a from h2ink where timestamp_c > (UNIX_TIMESTAMP('20160801') * 1000) 
           union
-        select distinct author as a from h2text where timestamp_c > (UNIX_TIMESTAMP('20160801') * 1000) 
+        select distinct author as a from h2multiwordtext where timestamp_c > (UNIX_TIMESTAMP('20160801') * 1000) 
           union
         select distinct author as a from h2image where timestamp_c > (UNIX_TIMESTAMP('20160801') * 1000)
       ) as bob;
@@ -83,7 +83,7 @@ or:
 
     > select sum(
         ( select count(distinct author) from h2ink where timestamp_c > (UNIX_TIMESTAMP('20160801') * 1000) ) +
-        ( select count(distinct author) from h2text where timestamp_c > (UNIX_TIMESTAMP('20160801') * 1000) ) +
+        ( select count(distinct author) from h2multiwordtext where timestamp_c > (UNIX_TIMESTAMP('20160801') * 1000) ) +
         ( select count(distinct author) from h2image where timestamp_c > (UNIX_TIMESTAMP('20160801') * 1000) ) +
         ( select count(distinct author) from h2quizresponse where timestamp_c > (UNIX_TIMESTAMP('20160801') * 1000) )
       );
@@ -93,7 +93,7 @@ or:
     > select count(a) from (
         select distinct author as a from h2ink where timestamp_c > (UNIX_TIMESTAMP('20160801') * 1000) 
           union
-        select distinct author as a from h2text where timestamp_c > (UNIX_TIMESTAMP('20160801') * 1000) 
+        select distinct author as a from h2multiwordtext where timestamp_c > (UNIX_TIMESTAMP('20160801') * 1000) 
           union
         select distinct author as a from h2image where timestamp_c > (UNIX_TIMESTAMP('20160801') * 1000) 
           union
