@@ -2,7 +2,7 @@
 
     $ sudo yum install munin-node
 
-# Configure:
+# Configure
 
 To allow Quacker to access this munin node:
 
