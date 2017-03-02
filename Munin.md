@@ -1,5 +1,7 @@
 # Install
 
+To add a machine as a munin node, which can then be interrogated by the munin master (typically Quacker):
+
     $ sudo yum install munin-node
 
 # Configure
