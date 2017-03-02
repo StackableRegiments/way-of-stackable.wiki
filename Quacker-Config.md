@@ -18,6 +18,7 @@ Start the bastion jumpbox.
 
 SSH to quacker.
 
+    $ sudo -i
     $ cd /srv/quackerConfig
     $ git pull
 
