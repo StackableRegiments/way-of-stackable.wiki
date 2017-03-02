@@ -29,3 +29,4 @@
   * [[Quacker]]
     * [[Quacker Config]]
     * [[Quacker Deploy]]
+    * [[Munin]]
