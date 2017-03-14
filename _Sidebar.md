@@ -22,7 +22,6 @@
   * [[MeTL]]
     * [[Database]]
     * [[Endpoints]]
-    * [[MeTL Config]]
     * [[SLU Groups]]
     * [[Update MeTL Host]]
   * [[MeTLing Pot]]
