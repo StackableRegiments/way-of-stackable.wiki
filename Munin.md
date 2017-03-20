@@ -12,4 +12,6 @@ To allow Quacker to access this munin node:
     $ cd /etc/munin
     $ vi munin-node.conf
 
-    cidr_allow 172.31.0.0/16
+    cidr_allow <subnet>
+
+Current AWS subnet is: `172.31.0.0/16`
