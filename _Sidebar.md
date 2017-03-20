@@ -22,7 +22,6 @@
   * [[MeTL]]
     * [[Database]]
     * [[Endpoints]]
-    * [[SLU Groups]]
     * [[Update MeTL Host]]
   * [[MeTLing Pot]]
   * [[Quacker]]
