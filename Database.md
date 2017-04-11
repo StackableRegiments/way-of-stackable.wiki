@@ -116,3 +116,6 @@ or:
 
     > select * from h2image where source like '%3916001%' order by timestamp_c desc limit 10;
 
+### Find student content in a course
+
+    > select r.author as 'Student', r.room, c2.title as 'Conversation', t.words from ( select a.author, s.room from ( select distinct a.author from h2conversation c join h2attendance a on c.jid = a.room  where c.jid = 3363000 and a.author not in ('ANALYST1','ANALYST2','TEACHER') and a.author = 'XXXXX' ) as a  join ( ( select author, room from h2multiwordtext ) union ( select author, room from h2ink) union ( select author, room from h2image) )  as s on a.author = s.author ) as r left join h2conversation c2 on r.room REGEXP '[0-9]+$'  and c2.jid = concat(reverse(substring(reverse(r.room),4)),'000')  left join ( select room, words, timestamp_c from h2multiwordtext  order by timestamp_c asc ) as t on c2.jid = concat(reverse(substring(reverse(t.room),4)),'000')  order by r.author, c2.title;
