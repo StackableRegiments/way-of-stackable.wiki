@@ -105,3 +105,14 @@ or:
     > select count(distinct author) from h2attendance 
       where timestamp_c > UNIX_TIMESTAMP('20160801') * 1000;
 
+## Troubleshooting
+
+### Find images with bad 'source'
+
+    > select timestamp_c, from_unixtime(timestamp_c / 1000), author from h2image where source REGEXP ' ' order by timestamp_c desc;
+    > select timestamp_c, from_unixtime(timestamp_c / 1000), author from h2image where source REGEXP '\n' order by timestamp_c desc;
+
+### Find images for a slide
+
+    > select * from h2image where source like '%3916001%' order by timestamp_c desc limit 10;
+
