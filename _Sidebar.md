@@ -11,6 +11,7 @@
   * [[Package]]
   * [[Deploy]]
   * [[Release]]
+* [[Tools]]
 * [[Test]]
 * Operations
   * [[AWS]]
