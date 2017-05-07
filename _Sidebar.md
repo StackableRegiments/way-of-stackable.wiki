@@ -3,7 +3,7 @@
   * [[Issue Types]]
   * [[Workflow]]
 * [[Branching Model]]
-* MeTL SDLC
+* Stackable Process
   * [[Develop]]
     * [[Debug iPad Remotely]]
   * [[Document]]
@@ -11,6 +11,7 @@
   * [[Package]]
   * [[Deploy]]
   * [[Release]]
+  * [[Sample]]
 * [[Tools]]
 * [[Test]]
 * Operations
