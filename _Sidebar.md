@@ -11,7 +11,7 @@
   * [[Package]]
   * [[Deploy]]
   * [[Release]]
-  * [[Sample]]
+  * [[Process Sample]]
 * [[Tools]]
 * [[Test]]
 * Operations
