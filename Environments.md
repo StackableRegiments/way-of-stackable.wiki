@@ -19,7 +19,7 @@ SLU alpha group's host for distributing the C# client.
 ### Test
 
 #### D2L Test (*metl-test-slu (d2l-metl-test)*) @ [d2l-metl-test.stackableregiments.com](https://d2l-metl-test.stackableregiments.com) 
-Current test environment.  Uses `metltest` database.
+Current test environment.
 
 ### Deprecated
 
