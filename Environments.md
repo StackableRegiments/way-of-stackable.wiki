@@ -5,7 +5,7 @@
 ### Production 
 
 #### SLU Prod (*metl-prod-slu (slu-prd-aurora)*) @ [whiteboard.saintleo.edu](https://whiteboard.saintleo.edu)
-Current production environment.
+Current production environment.  Uses `slubeta` database.
 
 #### MeTL -> Whiteboard (*metl-redirector-prod-slu*) @ [metl.saintleo.edu](https://metl.saintleo.edu)
 Apache redirector from metl.saintleo.edu to whiteboard.lionsshare.saintleo.edu.
@@ -19,7 +19,7 @@ SLU alpha group's host for distributing the C# client.
 ### Test
 
 #### D2L Test (*metl-test-slu (d2l-metl-test)*) @ [d2l-metl-test.stackableregiments.com](https://d2l-metl-test.stackableregiments.com) 
-Current test environment.
+Current test environment.  Uses `metltest` database.
 
 ### Deprecated
 
@@ -30,7 +30,7 @@ Current test environment.
 ### Production
 
 #### Training (*metl-prod-training*) @ [training.stackableregiments.com](https://training.stackableregiments.com)
-Current production environment for non-SLU clients (no support contract).
+Current production environment for non-SLU clients (no support contract).  Uses `training_stackable` database.
 
 #### Demo (*metl2011-demo*) @ [demo.stackableregiments.com](https://demo.stackableregiments.com)
 Web client and C# stack for 2014 version.
@@ -53,7 +53,7 @@ Apache redirector: metl.stackableregiments.com to stackableregiments.github.io/a
 ### Demo
 
 #### Symposium (*metl-symposium*) @ [symposium.stackableregiments.com](https://symposium.stackableregiments.com)
-???
+???  Uses `symposium` database.
 
 #### Future (*metl-future*) @ [future.stackableregiments.com](https://future.stackableregiments.com)
 Demo of future capabilities, from `future` git branch.
