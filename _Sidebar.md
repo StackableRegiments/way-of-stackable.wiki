@@ -13,6 +13,7 @@
   * [[Release]]
   * [[Process Sample]]
 * [[Tools]]
+  * [[Git]]
 * [[Test]]
 * Operations
   * [[AWS]]
