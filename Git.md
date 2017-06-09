@@ -1,3 +1,5 @@
+# Commonly Used Actions
+
 ## Fetch
 
 Download all branches and changes from the remote repository, and remove orphaned local branches.
