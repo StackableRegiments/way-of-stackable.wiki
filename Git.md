@@ -18,6 +18,16 @@ Create a new local branch.
 
     > git checkout -b <branch_name>
 
+## Checkout
+
+Checkout from an existing branch.
+
+    > git checkout <branch_name>
+
+Checkout from an existing tag.
+
+    > git checkout tags/<tag_name>
+
 ## Commit
 
 Commit local changes to a local branch.
