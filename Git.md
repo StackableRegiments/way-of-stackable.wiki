@@ -18,6 +18,12 @@ Create a new local branch.
 
     > git checkout -b <branch_name>
 
+## Delete Branch
+
+Delete a local branch.
+
+    > git checkout -d <branch_name>
+
 ## Checkout
 
 Checkout from an existing branch.
