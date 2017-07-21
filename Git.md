@@ -22,7 +22,7 @@ Create a new local branch.
 
 Delete a local branch.
 
-    > git checkout -d <branch_name>
+    > git branch -d <branch_name>
 
 ## Checkout
 
