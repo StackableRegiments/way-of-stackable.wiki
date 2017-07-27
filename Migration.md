@@ -10,6 +10,6 @@ Check target MeTL server config:
       <bufferUploadsOnDisk>true</bufferUploadsOnDisk>
     </liftConfiguration>
 
-Check jetty settings in startup script:
+Check jetty settings in startup script (/srv/init.d/jetty):
 
-    /srv/etc/jetty
+    -Dorg.eclipse.jetty.server.Request.maxFormContentSize=300000000
