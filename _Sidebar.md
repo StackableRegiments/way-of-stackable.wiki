@@ -26,6 +26,7 @@
     * [[Database]]
     * [[Endpoints]]
     * [[Update MeTL Host]]
+    * [[Migration]]
   * [[MeTLing Pot]]
   * [[Quacker]]
     * [[Quacker Config]]
