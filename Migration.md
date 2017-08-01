@@ -9,7 +9,12 @@ Check target MeTL server config:
       <maxMimeFileSize>524288000</maxMimeFileSize>
       <bufferUploadsOnDisk>true</bufferUploadsOnDisk>
     </liftConfiguration>
+    <importerPerformance parallelism="8"/>
 
 Check jetty settings in startup script (/srv/init.d/jetty):
 
     -Dorg.eclipse.jetty.server.Request.maxFormContentSize=300000000
+
+Check DBImporter config:
+
+    <parallelism>8</parallelism>
