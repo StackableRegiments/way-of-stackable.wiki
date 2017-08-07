@@ -16,4 +16,4 @@ To SCP (Secure CoPy) to the jumpbox using PuTTY:
 
 To SCP to internal servers from the jumpbox:
 
-   scp -i "[name].pem" ec2-user@[internal-name]:[filename]
+   scp -i "[name].pem" ec2-user@[internalHostName]:[fileName]
