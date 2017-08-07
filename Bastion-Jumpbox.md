@@ -12,8 +12,8 @@ Scripts to login to other servers are located in `~/bin`.
 
 To SCP (Secure CoPy) to the jumpbox using PuTTY:
 
-   pscp -i [name.ppk] ec2-user@ec2-[XXX-XXX-XXX-XXX].compute-1.amazonaws.com
+   pscp -i [name.ppk] [sourceFilename] ec2-user@ec2-[XXX-XXX-XXX-XXX].compute-1.amazonaws.com:[destFilename]
 
 To SCP to internal servers from the jumpbox:
 
-   scp -i "[name].pem" ec2-user@[internalHostName]:[fileName]
+   scp -i "[name].pem" [sourceFilename] ec2-user@[internalHostName]:[destFilename]
