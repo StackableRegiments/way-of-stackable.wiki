@@ -6,6 +6,7 @@
 * Stackable Process
   * [[Develop]]
     * [[Debug iPad Remotely]]
+    * [[Libraries in Sonatype]]
   * [[Document]]
   * [[Prepare for Release]]
   * [[Package]]
