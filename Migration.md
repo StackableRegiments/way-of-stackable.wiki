@@ -15,6 +15,10 @@ Check jetty settings in startup script (/srv/init.d/jetty):
 
     -Dorg.eclipse.jetty.server.Request.maxFormContentSize=300000000
 
+Check java settings in startup script (/srv/init.d/jetty):
+
+    -Xmx2048M
+
 Check DBImporter config:
 
     <parallelism>8</parallelism>
