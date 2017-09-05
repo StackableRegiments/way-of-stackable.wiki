@@ -52,4 +52,14 @@ jetty.setuid.groupName=metl
 -Djdk.tls.ephemeralDHKeySize=2048
 ```
 
+- Make changes to `/srv/jetty/etc` files:
+
+- Use the new Jetty version
+```
+> /etc/init.d/jetty stop
+> rm /srv/jetty
+> ln -s /srv/jetty-distribution-<version> /srv/jetty
+> /etc/init.d/jetty start
+```
+
 Reference: [Jetty upgrade notes](http://www.eclipse.org/jetty/documentation/current/upgrading-jetty.html)
