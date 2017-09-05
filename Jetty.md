@@ -13,8 +13,9 @@ Jetty runs from `/srv/jetty`.  This is a symlink to `/srv/jetty-distribution-9.x
   - `/appConf` holds the application config
   - `/webApps` holds `context.xml` that directs Jetty to the WAR in `/apps`
   - `/etc` holds Jetty configuration.  Rename the existing `/etc` directory to `/etc-original` first.
+- Create in the new jetty dir:
   - `/ssl` is a symlink to `../ssl`
-
-
+  - `/tmp` holds temporary files.
+- Change the ownership to `metl` with `chmod metl:metl -R *`
 
 Reference: [Jetty upgrade notes](http://www.eclipse.org/jetty/documentation/current/upgrading-jetty.html)
