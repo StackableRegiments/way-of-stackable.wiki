@@ -5,7 +5,7 @@ Jetty is used as a web server for the MeTL Lift application.  When developing lo
 - Backup the server (snapshot to an AMI).
 - Download the Jetty zip (eg `9.4.6.v20170531` from [Jetty download page](http://www.eclipse.org/jetty/download.html)).
 
-Jetty runs from `/srv/jetty`.  This is a symlink to `/srv/jetty-distribution-9.x`.  
+Jetty runs from `/srv/jetty`.  This is a symlink to `/srv/jetty-distribution-<version>`.  
 
 - Unzip the Jetty zip to a parallel directory in `/srv` for the new distribution.  Don't update the symlink yet.
 - Copy from the old jetty dir to the new one:
