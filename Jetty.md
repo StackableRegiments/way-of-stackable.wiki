@@ -13,7 +13,7 @@ Jetty runs from `/srv/jetty`.  This is a symlink to `/srv/jetty-distribution-9.x
   - `/appConf` holds the application config
   - `/webApps` holds `context.xml` that directs Jetty to the WAR in `/apps`
   - `/etc` holds Jetty configuration.  Rename the existing `/etc` directory to `/etc-original` first.
-  - `/ssl`/ is a symlink to `../ssl`
+  - `/ssl` is a symlink to `../ssl`
 
 
 
