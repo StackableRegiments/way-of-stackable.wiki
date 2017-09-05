@@ -19,37 +19,37 @@ Jetty runs from `/srv/jetty`.  This is a symlink to `/srv/jetty-distribution-9.x
 - Change the ownership to `metl` with `chmod metl:metl -R *`
 - Add to the bottom of `start.ini`:
 ```
-    # ------------- Stackable Custom -----------------------
+# ------------- Stackable Custom -----------------------
 
-    jetty.httpConfig.securePort=443
-    #jetty.secure.port=443
+jetty.httpConfig.securePort=443
+#jetty.secure.port=443
+
+--module=console-capture
+--module=requestlog
+
+--module=ssl
+
+jetty.ssl.port=443
+#ssl.port=443
+
+jetty.sslContext.keyStorePath=ssl/metl.jks
+jetty.sslContext.keyStorePassword=helpme
+jetty.sslContext.keyStoreType=JKS
+jetty.sslContext.keyManagerPassword=helpme
+jetty.sslContext.trustStorePath=ssl/metl.jks
+jetty.sslContext.trustStorePassword=helpme
+jetty.sslContext.trustStoreType=helpme
+
+--module=https
+--module=setuid
+
+jetty.setuid.userName=metl
+jetty.setuid.groupName=metl
+
+# TLS configuration
+-Dhttps.protocols="TLSv1,TLSv1.1,TLSv1.2"
+-Djdk.tls.client.protocols="TLSv1,TLSv1.1,TLSv1.2"
+-Djdk.tls.ephemeralDHKeySize=2048
 ```
-
-    `--module=console-capture`
-    `--module=requestlog`
-
-    `--module=ssl`
-
-    `jetty.ssl.port=443`
-    `#ssl.port=443`
-
-    `jetty.sslContext.keyStorePath=ssl/metl.jks`
-    `jetty.sslContext.keyStorePassword=helpme`
-    `jetty.sslContext.keyStoreType=JKS`
-    `jetty.sslContext.keyManagerPassword=helpme`
-    `jetty.sslContext.trustStorePath=ssl/metl.jks`
-    `jetty.sslContext.trustStorePassword=helpme`
-    `jetty.sslContext.trustStoreType=helpme`
-
-    `--module=https`
-    `--module=setuid`
-
-    `jetty.setuid.userName=metl`
-    `jetty.setuid.groupName=metl`
-
-    `# TLS configuration`
-    `-Dhttps.protocols="TLSv1,TLSv1.1,TLSv1.2"`
-    `-Djdk.tls.client.protocols="TLSv1,TLSv1.1,TLSv1.2"`
-    `-Djdk.tls.ephemeralDHKeySize=2048`
 
 Reference: [Jetty upgrade notes](http://www.eclipse.org/jetty/documentation/current/upgrading-jetty.html)
