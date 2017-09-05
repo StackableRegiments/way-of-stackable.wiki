@@ -18,11 +18,12 @@ Jetty runs from `/srv/jetty`.  This is a symlink to `/srv/jetty-distribution-9.x
   - `/tmp` holds temporary files.
 - Change the ownership to `metl` with `chmod metl:metl -R *`
 - Add to the bottom of `start.ini`:
+```
+    # ------------- Stackable Custom -----------------------
 
-    `# ------------- Stackable Custom -----------------------`
-
-    `jetty.httpConfig.securePort=443`
-    `#jetty.secure.port=443`
+    jetty.httpConfig.securePort=443
+    #jetty.secure.port=443
+```
 
     `--module=console-capture`
     `--module=requestlog`
