@@ -19,34 +19,36 @@ Jetty runs from `/srv/jetty`.  This is a symlink to `/srv/jetty-distribution-9.x
 - Change the ownership to `metl` with `chmod metl:metl -R *`
 - Add to the bottom of `start.ini`:
 
-    jetty.httpConfig.securePort=443
-    #jetty.secure.port=443
+    `# ------------- Stackable Custom -----------------------`
 
-    --module=console-capture
-    --module=requestlog
+    `jetty.httpConfig.securePort=443`
+    `#jetty.secure.port=443`
 
-    --module=ssl
+    `--module=console-capture`
+    `--module=requestlog`
 
-    jetty.ssl.port=443
-    #ssl.port=443
+    `--module=ssl`
 
-    jetty.sslContext.keyStorePath=ssl/metl.jks
-    jetty.sslContext.keyStorePassword=helpme
-    jetty.sslContext.keyStoreType=JKS
-    jetty.sslContext.keyManagerPassword=helpme
-    jetty.sslContext.trustStorePath=ssl/metl.jks
-    jetty.sslContext.trustStorePassword=helpme
-    jetty.sslContext.trustStoreType=helpme
+    `jetty.ssl.port=443`
+    `#ssl.port=443`
 
-    --module=https
-    --module=setuid
+    `jetty.sslContext.keyStorePath=ssl/metl.jks`
+    `jetty.sslContext.keyStorePassword=helpme`
+    `jetty.sslContext.keyStoreType=JKS`
+    `jetty.sslContext.keyManagerPassword=helpme`
+    `jetty.sslContext.trustStorePath=ssl/metl.jks`
+    `jetty.sslContext.trustStorePassword=helpme`
+    `jetty.sslContext.trustStoreType=helpme`
 
-    jetty.setuid.userName=metl
-    jetty.setuid.groupName=metl
+    `--module=https`
+    `--module=setuid`
 
-    # TLS configuration
-    -Dhttps.protocols="TLSv1,TLSv1.1,TLSv1.2"
-    -Djdk.tls.client.protocols="TLSv1,TLSv1.1,TLSv1.2"
-    -Djdk.tls.ephemeralDHKeySize=2048
+    `jetty.setuid.userName=metl`
+    `jetty.setuid.groupName=metl`
+
+    `# TLS configuration`
+    `-Dhttps.protocols="TLSv1,TLSv1.1,TLSv1.2"`
+    `-Djdk.tls.client.protocols="TLSv1,TLSv1.1,TLSv1.2"`
+    `-Djdk.tls.ephemeralDHKeySize=2048`
 
 Reference: [Jetty upgrade notes](http://www.eclipse.org/jetty/documentation/current/upgrading-jetty.html)
