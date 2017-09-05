@@ -8,7 +8,7 @@ Jetty is used as a web server for the MeTL Lift application.  When developing lo
 Jetty runs from `/srv/jetty`.  This is a symlink to `/srv/jetty-distribution-9.x`.  
 
 - Unzip the Jetty zip to a parallel directory in `/srv` for the new distribution.  Don't update the symlink yet.
-- Copy the following from the old jetty dir to the new one:
+- Copy from the old jetty dir to the new one:
   - `/apps` holds the WAR as well as the release script for downloading new versions from S3
   - `/appConf` holds the application config
   - `/webApps` holds `context.xml` that directs Jetty to the WAR in `/apps`
@@ -17,5 +17,38 @@ Jetty runs from `/srv/jetty`.  This is a symlink to `/srv/jetty-distribution-9.x
   - `/ssl` is a symlink to `../ssl`
   - `/tmp` holds temporary files.
 - Change the ownership to `metl` with `chmod metl:metl -R *`
+- Add to the bottom of `start.ini`:
+
+    # ------------- Stackable Custom -----------------------
+
+    jetty.httpConfig.securePort=443
+    #jetty.secure.port=443
+
+    --module=console-capture
+    --module=requestlog
+
+    --module=ssl
+
+    jetty.ssl.port=443
+    #ssl.port=443
+
+    jetty.sslContext.keyStorePath=ssl/metl.jks
+    jetty.sslContext.keyStorePassword=helpme
+    jetty.sslContext.keyStoreType=JKS
+    jetty.sslContext.keyManagerPassword=helpme
+    jetty.sslContext.trustStorePath=ssl/metl.jks
+    jetty.sslContext.trustStorePassword=helpme
+    jetty.sslContext.trustStoreType=helpme
+
+    --module=https
+    --module=setuid
+
+    jetty.setuid.userName=metl
+    jetty.setuid.groupName=metl
+
+    # TLS configuration
+    -Dhttps.protocols="TLSv1,TLSv1.1,TLSv1.2"
+    -Djdk.tls.client.protocols="TLSv1,TLSv1.1,TLSv1.2"
+    -Djdk.tls.ephemeralDHKeySize=2048
 
 Reference: [Jetty upgrade notes](http://www.eclipse.org/jetty/documentation/current/upgrading-jetty.html)
