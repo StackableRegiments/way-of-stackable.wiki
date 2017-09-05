@@ -19,8 +19,6 @@ Jetty runs from `/srv/jetty`.  This is a symlink to `/srv/jetty-distribution-9.x
 - Change the ownership to `metl` with `chmod metl:metl -R *`
 - Add to the bottom of `start.ini`:
 
-    # ------------- Stackable Custom -----------------------
-
     jetty.httpConfig.securePort=443
     #jetty.secure.port=443
 
