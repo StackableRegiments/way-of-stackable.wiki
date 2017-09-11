@@ -21,6 +21,7 @@
     * [[Bastion Jumpbox]]
     * [[Environments]]
     * [[AMI]]
+    * [[CloudFront]]
   * [[DNS Admin]]
   * [[Google Analytics]]
   * [[Jetty]]
