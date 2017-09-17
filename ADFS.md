@@ -26,6 +26,6 @@ No valid subject assertion found in response`
 - Log on to production via bastion jumpbox
 - Go to `/srv/jetty/appConf` folder
 - Rename existing `federationmetadata.xml` to `federationmetadata-<YYYYMMDD>.xml`
-`mv federationmetadata.xml federationmetadata.xml.<YYYYMMDD>`
+`sudo mv federationmetadata.xml federationmetadata.xml.<YYYYMMDD>`
 - Get the new federation metadata from:
-`wget https://fs.saintleo.edu/federationmetadata/2007-06/FederationMetadata.xml`
+`sudo wget https://fs.saintleo.edu/federationmetadata/2007-06/FederationMetadata.xml -O federationmetadata.xml`
