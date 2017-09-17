@@ -29,3 +29,7 @@ No valid subject assertion found in response`
 `sudo mv federationmetadata.xml federationmetadata.xml.<YYYYMMDD>`
 - Get the new federation metadata from:
 `sudo wget https://fs.saintleo.edu/federationmetadata/2007-06/FederationMetadata.xml -O federationmetadata.xml`
+- Change ownership:
+`sudo chown metl:metl federationmetadata.xml`
+- Restart server:
+`/etc/init.d/jetty restart`
