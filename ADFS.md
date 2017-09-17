@@ -1,7 +1,5 @@
 # Updating ADFS Federation Configuration
 
-
-
 When communicating with an ADFS store via SAML, the process (SAML v2 redirect flow) is:
 
 - User comes to MeTL unauthenticated
@@ -17,3 +15,17 @@ There are two ways of configuring a service provider for an IDP.
 1. The non-Microsoft way which requires knowledge of the IDP (federation metadata), and the public key
 2. The Microsoft way which provides the knowledge of the IDP via a publicly accessible endpoint along with the public key
 
+## Problem: The IDP has invalidated the current public key
+
+`HTTP ERROR 500
+Problem accessing /saml-callback. Reason:
+No valid subject assertion found in response`
+
+## Solution: Get a new one and reconfigure MeTL
+
+- Log on to production via bastion jumpbox
+- Go to `/srv/jetty/appConf` folder
+- Rename existing `federationmetadata.xml` to `federationmetadata-<YYYYMMDD>.xml`
+`mv federationmetadata.xml federationmetadata.xml.<YYYYMMDD>`
+- Get the new federation metadata from:
+`wget https://fs.saintleo.edu/federationmetadata/2007-06/FederationMetadata.xml`
