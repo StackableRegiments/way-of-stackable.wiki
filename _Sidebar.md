@@ -29,6 +29,7 @@
     * [[ADFS]]
     * [[Database]]
     * [[Endpoints]]
+    * [[Health Checker]]
     * [[Update MeTL Host]]
     * [[Migration]]
   * [[MeTLing Pot]]
