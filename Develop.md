@@ -12,5 +12,7 @@ Every commit message should start with a JiraID (eg **METL-123**).  This ensures
 
 # Grunt
 
+Grunt is run via `grunt.sh`.  Before this will work, grunt needs to be installed via npm:
+
     > cd src/main/assets/build
     > npm install
