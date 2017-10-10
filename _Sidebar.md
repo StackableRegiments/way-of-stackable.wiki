@@ -32,6 +32,7 @@
     * [[Health Checker]]
     * [[Update MeTL Host]]
     * [[Migration]]
+    * [[SSL Certs]]
   * [[MeTLing Pot]]
   * [[Quacker]]
     * [[Quacker Config]]
