@@ -31,21 +31,21 @@ Create a p12 keystore containing the public and intermediate certificates.
 
     > openssl pkcs12 -export -in certAndCa.pem -inkey private.key -out keystore.p12 -name jetty  
 
-This will prompt for a keystore password for the P12 keystore. When testing, set the password to 'helpme'.
+This will prompt for a 'keystore password' for the P12 keystore. When testing, set the password to 'helpme'.
 
 Create a JKS from the p12 keystore.
 
     > keytool -importkeystore -destkeystore keystore.jks -srckeystore keystore.p12 -srcstoretype PKCS12 -srcstorepass helpme -alias jetty
 
-This will prompt for a keystore password for the JKS keystore. When testing, set the password to 'helpme'.
+This will prompt for a 'keystore password' for the JKS keystore. When testing, set the password to 'helpme'.
 
-Set a new private key password (within the keystore).  This has most likely been set by default to the same as the keystore password ('helpme').
+Set a new 'private key password' (within the keystore).  This has most likely been set by default to the same as the keystore password ('helpme').
 
     > keytool -keypasswd -alias jetty -keystore keystore.jks
 
 This will prompt for a password for the private key, which must be different from the JKS keystore password.
 
-Import it into jetty.  Set the truststore location and password to the same as the keystore password.  Set the keystoretrustmanager password to the private key’s password.  Ensure the keystore is readable by the jetty process.
+Import it into jetty.  Set the truststore path, and the keystore path to point at the new keystore file.  Set the truststore password and the keystore password to the JKS 'keystore password'.  Set the keystoretrustmanager password to the 'private key password'.  Ensure the keystore is readable by the jetty process.
 
 ## Converting certificate format
 
