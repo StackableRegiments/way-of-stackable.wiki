@@ -45,7 +45,15 @@ Set a new 'private key password' (within the keystore).  This has most likely be
 
 This will prompt for a password for the private key, which must be different from the JKS keystore password.
 
-Import it into jetty.  Set the truststore path, and the keystore path to point at the new keystore file.  Set the truststore password and the keystore password to the JKS 'keystore password'.  Set the keystoretrustmanager password to the 'private key password'.  Ensure the keystore is readable by the jetty process.
+Import it into jetty.  Set jetty params, either via the `etc/ssl-context.xml` file (preferred so that read permissions can be set), or via `-D` params in the startup script (less secure as other system users can see the command used to start a process). 
+
+- jetty.sslContext.trustStorePath = new keystore file
+- jetty.sslContext.trustStorePassword = the JKS 'keystore password'
+- jetty.sslContext.keyStorePath = new keystore file
+- jetty.sslContext.keyStorePassword = the JKS 'keystore password'
+- jetty.sslContext.keyManagerPassword = 'private key password'
+
+Ensure the keystore is readable by the jetty process.
 
 ## Converting certificate format
 
