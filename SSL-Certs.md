@@ -14,8 +14,27 @@
 8. CP provides a bundle containing public certificate and intermediate to SVC
 9. SVC installs the public certificate and private key to a keystore so that the webserver can refer to them (eg Jetty)
 
-# Parties for SLU
+## Parties for SLU
 
 - SVC is Stackable
 - CP is Thawte (presumably)
 - DNS manager is SLU
+
+# Creating a Java Key Store (JKS) for Jetty
+
+The public (`server.crt`) and intermediate (`ca.crt`) certificate files must be in x509 base64-encoded format.
+
+    > cat server.crt > certAndCa.pem
+    > cat ca.crt >> certAndCa.pem
+    > openssl pkcs12 -export -in certAndCa.pem -inkey private.key -out keystore.p12 -name jetty  
+
+(set the password as “helpme”)
+
+    > keytool -importkeystore -destkeystore keystore.jks -srckeystore keystore.p12 -srcstoretype PKCS12 -srcstorepass helpme -alias jetty
+    > keytool -keypasswd -alias jetty -keystore keystore.jks
+
+Import it into jetty.  Set the truststore location and password to the same as the keystore password.  Set the keystoretrustmanager password to the private key’s password.  Ensure the keystore is readable by the jetty process.
+
+## Converting certificate format
+
+If certificates are provided in P7B format (Windows) then "open" them (using the inbuilt tool from Windows Explorer), and export as x509 base64-encoded.
