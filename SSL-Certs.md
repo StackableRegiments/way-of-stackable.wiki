@@ -31,27 +31,38 @@ Create a p12 keystore containing the public and intermediate certificates.
 
     > openssl pkcs12 -export -in certAndCa.pem -inkey private.key -out keystore.p12 -name jetty  
 
-This will prompt for a 'keystore password' for the P12 keystore. When testing, set the password to 'helpme'.
+This will prompt for a 'keystore password' for the P12 keystore.
 
 Create a JKS from the p12 keystore.
 
-    > keytool -importkeystore -destkeystore keystore.jks -srckeystore keystore.p12 -srcstoretype PKCS12 -srcstorepass helpme -alias jetty
+    > keytool -importkeystore -destkeystore keystore.jks -srckeystore keystore.p12 -srcstoretype PKCS12 -srcstorepass [password] -alias jetty
 
-This will prompt for a 'keystore password' for the JKS keystore. When testing, set the password to 'helpme'.
+This will prompt for a 'keystore password' for the JKS keystore.
 
-Set a new 'private key password' (within the keystore).  This has most likely been set by default to the same as the keystore password ('helpme').
+Set a new 'private key password' (within the keystore).  This has most likely been set by default to the same as the keystore password (see above).
 
     > keytool -keypasswd -alias jetty -keystore keystore.jks
 
-This will prompt for a password for the private key, which must be different from the JKS keystore password.
+This will prompt for a password for the private key, which must be different from the JKS 'keystore password'.
 
-Import it into jetty.  Set jetty params, either via the `etc/ssl-context.xml` file (preferred so that read permissions can be set), or via `-D` params in the startup script (less secure as other system users can see the command used to start a process). 
+Update Jetty to reference the new file with new passwords, via the `etc/ssl-context.xml` file (more secure as filesystem permissions can be set to restrict access by other system users).
 
-- jetty.sslContext.trustStorePath = new keystore file
-- jetty.sslContext.trustStorePassword = the JKS 'keystore password'
-- jetty.sslContext.keyStorePath = new keystore file
-- jetty.sslContext.keyStorePassword = the JKS 'keystore password'
-- jetty.sslContext.keyManagerPassword = 'private key password'
+    <Set name="KeyStorePath"><Property name="jetty.base" default="." />/[keystore file]</Set>
+    <Set name="KeyStorePassword">[keystore password]</Set>
+    <Set name="KeyStoreType">JKS</Set>
+    <Set name="KeyStoreProvider"><Property name="jetty.sslContext.keyStoreProvider"/></Set>
+    <Set name="KeyManagerPassword">[private key password]</Set>
+    <Set name="TrustStorePath"><Property name="jetty.base" default="." />/[keystore file]</Set>
+    <Set name="TrustStorePassword">[keystore password]</Set>
+    <Set name="TrustStoreType">JKS</Set>
+
+This can also be done via `-D` params in the startup script (less secure as other system users can see the command used to start a process). 
+
+- jetty.sslContext.trustStorePath = [keystore file]
+- jetty.sslContext.trustStorePassword = [keystore password]
+- jetty.sslContext.keyStorePath = [keystore file]
+- jetty.sslContext.keyStorePassword = [keystore password]
+- jetty.sslContext.keyManagerPassword = [private key password]
 
 Ensure the keystore is readable by the jetty process.
 
