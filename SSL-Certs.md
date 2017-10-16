@@ -45,6 +45,8 @@ Set a new 'private key password' (within the keystore).  This has most likely be
 
 This will prompt for a password for the private key, which must be different from the JKS 'keystore password'.
 
+_NOTE: currently Vysper requires the passwords to be the same, so there are additional hoops to jump through to get them in that way._
+
 Update Jetty to reference the new file with new passwords, via the `etc/ssl-context.xml` file (more secure as filesystem permissions can be set to restrict access by other system users).
 
     <Set name="KeyStorePath"><Property name="jetty.base" default="." />/[keystore file]</Set>
