@@ -71,3 +71,14 @@ Ensure the keystore is readable by the jetty process.
 ## Converting certificate format
 
 If certificates are provided in P7B format (Windows) then "open" them (using the inbuilt tool from Windows Explorer), and export as x509 base64-encoded.
+
+# Updating Apache SSL Certificates
+
+Apache (eg metl-prod-redirector) requires three files: private key (private.pem), intermediate certificate (ca.pem) and server certificate (server.pem).  As the names suggest, these are all in PEM format.
+
+After logging on to the redirector instance, update the files in `/srv/httpd/certs`.  The config and certificates directories are in a local git repo (no remotes) so also `git commit`.
+
+The new certificate can be tested by disabling the redirect function *temporarily* so that the certificate of the redirector can be viewed in a browser, rather than just redirecting which makes the certificate then inaccessible.  Edit `/srv/httpd/conf/ssl.conf` and disable the following lines (by preceding with `#`).
+
+    RewriteEngine on
+    RewriteRule "^/(.*)" "https://whiteboard.lionsshare.saintleo.edu/$1" [R,L]
