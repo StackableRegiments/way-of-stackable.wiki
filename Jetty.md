@@ -18,7 +18,7 @@ Jetty runs from `/srv/jetty`.  This is a symlink to `/srv/jetty-distribution-9.3
   - `tmp` holds temporary files.
 - Copy `etc-original/console-capture.xml` to `etc`.  Remove obsolete `jetty-logging.xml`.
 - Copy `etc-original/jetty-webapp.xml` to `etc`.
-- Change the ownership of all files recursively with `chmod metl:metl -R *`
+- Change the ownership of all files recursively with `chown metl:metl -R *`
 - Add to the bottom of `start.ini`:
 ```
 # ------------- Stackable Custom -----------------------
