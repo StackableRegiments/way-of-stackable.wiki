@@ -2,12 +2,11 @@ Discourse is an open source forum, available at [http://discourse.org].
 
 # Installing
 
-## Docker
+## Install Docker
 
 Create a new small AWS instance.  2GB memory is plenty.
 
     sudo yum install -y docker
-    sudo yum install -y git
     sudo service docker start
 
 Add the `ec2-user` user to the docker group.
@@ -20,4 +19,21 @@ Test the ability to run docker without root.
 
     docker info
 
-## Discourse
+## Install Discourse
+
+    sudo mkdir /var/discourse
+    sudo yum install -y git
+    sudo git clone https://github.com/discourse/discourse_docker.git /var/discourse
+
+## Configure Discourse
+
+    sudo -i
+    cd /var/discourse
+    ./discourse-setup
+
+`Hostname for your Discourse? [discourse.example.com]: `
+`Email address for admin account? [me@example.com]: `
+`SMTP server address? [smtp.example.com]: `
+`SMTP user name? [postmaster@discourse.example.com]: `
+`SMTP port [587]:`
+`SMTP password? []: `
