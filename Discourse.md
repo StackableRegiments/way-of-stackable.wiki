@@ -5,7 +5,9 @@ Discourse is an open source forum, available at [http://discourse.org].
 ## Install Docker
 
 Create a new small AWS instance.  2GB memory is plenty, but needs 16GB of disk.
+
 Create an elastic IP.  Associate it with the instance.
+
 Create a DNS record to the elastic IP.
 
     sudo yum install -y docker
