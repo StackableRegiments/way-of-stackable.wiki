@@ -22,6 +22,7 @@
     * [[Environments]]
     * [[AMI]]
     * [[CloudFront]]
+  * [[Discourse]]
   * [[DNS Admin]]
   * [[Google Analytics]]
   * [[Jetty]]
