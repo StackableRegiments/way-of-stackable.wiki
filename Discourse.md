@@ -4,7 +4,7 @@ Discourse is an open source forum, available at [http://discourse.org].
 
 ## Install Docker
 
-Create a new small AWS instance.  2GB memory is plenty.
+Create a new small AWS instance.  2GB memory is plenty, but needs 16GB of disk.
 
     sudo yum install -y docker
     sudo service docker start
