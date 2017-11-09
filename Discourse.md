@@ -1,5 +1,15 @@
 Discourse is an open source forum, available at [http://discourse.org].
 
+# Running
+
+Stop the Discourse app:
+
+    /var/discourse/launcher stop app
+
+Start the Discourse app:
+
+    /var/discourse/launcher start app
+
 # Installing
 
 ## Install Docker
