@@ -10,6 +10,12 @@ Start the Discourse app:
 
     /var/discourse/launcher start app
 
+# Monitoring
+
+Interesting logs in:
+
+    /var/discourse/shared/standalone/log/rails/production.log
+
 # Installing
 
 ## Install Docker
