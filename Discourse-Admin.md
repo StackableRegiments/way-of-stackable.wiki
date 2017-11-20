@@ -20,6 +20,10 @@
 * company full name: PartnerSPEAK
 * company domain: partnerspeak.org.au
 
+#### Basic Setup
+
+* ga universal tracking code: [code]
+
 #### Login
 
 * hide email address taken: true
