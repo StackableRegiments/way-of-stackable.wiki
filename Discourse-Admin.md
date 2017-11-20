@@ -35,3 +35,12 @@
 #### Email
 
 * private email: true
+
+#### Trust Levels
+
+* default invitee trust level: 0
+* min trust to create topic: 1
+
+#### Security
+
+* force https everywhere: *true*
