@@ -27,3 +27,11 @@
 #### Users
 
 * logout redirect: http://www.google.com
+
+#### Posting
+
+* emoji set: Google
+
+#### Email
+
+* private email: true
