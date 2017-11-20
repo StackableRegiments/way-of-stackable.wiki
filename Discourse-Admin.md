@@ -44,3 +44,7 @@
 #### Security
 
 * force https everywhere: *true*
+
+#### User Preferences 
+
+* default email digest frequency: never
