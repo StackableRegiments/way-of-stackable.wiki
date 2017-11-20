@@ -48,3 +48,15 @@
 #### User Preferences 
 
 * default email digest frequency: never
+
+#### Tags
+
+* tagging enabled: true
+* min trust to create tag: 4
+* min trust level to tag topics: 4
+* staff tags: critical
+
+#### Plugins
+
+* daily performance report: true
+* poll enabled: false
