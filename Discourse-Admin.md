@@ -1,0 +1,29 @@
+# Non-Default Settings
+
+## Admin
+
+### Settings
+
+#### Required
+
+* title: PartnerSPEAK
+* site description: A peer support forum for people (affected partners) concerned about child exploitation material viewed by their spouses or family members.
+* contact email: partnerspeak@stackableregiments.com
+* contact url: http://www.partnerspeak.org.au/about-partnerspeak
+* notification email: noreply@discourse.stackableregiments.com
+* site contact username: system
+* logo url: /uploads/default/original/1X/8f662a301d3f8c87ae7951dbe1f3a71a8cc3a162.png (logo-full.png)
+* logo small url: /uploads/default/original/1X/6f2f05133c3cbed53a62707ebe3f4d2848200adf.png (logo-small.png)
+* favicon url: /uploads/default/original/1X/c484f5f3c92596430a66d6c7dd3c8a774a1ce152.png
+* apple touch icon url: /uploads/default/original/1X/6f2f05133c3cbed53a62707ebe3f4d2848200adf.png
+* company short name: PartnerSPEAK
+* company full name: PartnerSPEAK
+* company domain: partnerspeak.org.au
+
+#### Login
+
+* hide email address taken: true
+
+#### Users
+
+* logout redirect: http://www.google.com
