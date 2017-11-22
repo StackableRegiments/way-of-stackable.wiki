@@ -48,6 +48,7 @@
 #### Posting
 
 * emoji set: Google
+* allow uncategorised topics: false
 * enable private messages: false
 * edit history visible to public: false
 * delete old hidden posts: false
@@ -68,6 +69,29 @@
 
 * default invitee trust level: 0
 * min trust to create topic: 1
+* tl1 requires topics entered: 1
+* tl1 requires read posts: 1
+* tl1 requires time spent mins: 1
+* tl2 requires topics entered: 999999999
+* tl2 requires read posts: 999999999
+* tl2 requires time spent mins: 999999999
+* tl2 requires days visited: 999999999
+* tl2 requires likes received: 999999999
+* tl2 requires likes given: 999999999
+* tl2 requires topic reply count: 999999999
+* tl3 time period: 1
+* tl3 requires days visited: 999999999
+* tl3 requires topics replied to: 999999999
+* tl3 requires topics viewed: 100
+* tl3 requires topics viewed cap: 999999999
+* tl3 requires posts read: 100
+* tl3 requires posts read cap: 99000
+* tl3 requires topics viewed all time: 999999999
+* tl3 requires posts read all time: 999999999
+* tl3 requires max flagged: 0
+* tl3 promotion min duration: 0
+* tl3 requires likes given: 999999999
+* tl3 requires likes received: 999999999
 
 #### Security
 
