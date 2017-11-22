@@ -47,6 +47,7 @@
 
 * emoji set: Google
 * enable private messages: false
+* delete old hidden posts: false
 
 #### Email
 
@@ -61,14 +62,23 @@
 #### Trust Levels
 
 * default invitee trust level: 0
-* min trust to create topic: 1
 
 #### Security
 
 * force https everywhere: *true*
+* allowed iframes: none
+
+#### Spam
+
+* flags required to hide post: 1
+* cooldown minutes after hiding posts: 1
+* num spam flags to silence new user: 0
+* notify mods when user silenced: true
+* flags default topics: true
 
 #### Other
 
+* notify about flags after: 12 (hours)
 * show create topics notice: false
 
 #### User Preferences 
