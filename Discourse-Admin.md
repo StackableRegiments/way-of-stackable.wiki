@@ -50,6 +50,8 @@
 
 #### Email
 
+* disable digest emails: true
+* disable emails: true
 * private email: true
 
 #### Files
@@ -64,6 +66,10 @@
 #### Security
 
 * force https everywhere: *true*
+
+#### Other
+
+* show create topics notice: false
 
 #### User Preferences 
 
