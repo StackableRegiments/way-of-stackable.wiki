@@ -37,7 +37,11 @@
 #### Users
 
 * logout redirect: http://www.google.com
+* enable names: false
+* email token valid hours: 1
 * enable user directory: false
+* allow anonymous posting: true
+* hide user profiles from public: true
 
 #### Posting
 
