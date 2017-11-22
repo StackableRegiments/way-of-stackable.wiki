@@ -23,22 +23,34 @@
 #### Basic Setup
 
 * ga universal tracking code: [code]
+* post menu: *remove* like-count, like, flag, share
+* share links: none
+* enable badges: false
+* enable whispers: true
 
 #### Login
 
+* enable signup cta: false
 * hide email address taken: true
+* maximum session age: 24 (hours)
 
 #### Users
 
 * logout redirect: http://www.google.com
+* enable user directory: false
 
 #### Posting
 
 * emoji set: Google
+* enable private messages: false
 
 #### Email
 
 * private email: true
+
+#### Files
+
+* max attachment size kb: 0
 
 #### Trust Levels
 
