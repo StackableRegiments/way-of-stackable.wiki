@@ -22,9 +22,11 @@
 
 #### Basic Setup
 
+* suggested topics: 0
 * ga universal tracking code: [code]
 * post menu: *remove* like-count, like, flag, share
 * share links: none
+* fixed category positions: true
 * enable badges: false
 * enable whispers: true
 
@@ -47,7 +49,10 @@
 
 * emoji set: Google
 * enable private messages: false
+* edit history visible to public: false
 * delete old hidden posts: false
+* approve unless trust level: 4
+* approve new topics unless trust level: 4
 
 #### Email
 
@@ -62,6 +67,7 @@
 #### Trust Levels
 
 * default invitee trust level: 0
+* min trust to create topic: 1
 
 #### Security
 
@@ -80,6 +86,7 @@
 
 * notify about flags after: 12 (hours)
 * show create topics notice: false
+* bootstrap mode min users: 0
 
 #### User Preferences 
 
