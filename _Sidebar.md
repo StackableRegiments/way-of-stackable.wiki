@@ -24,7 +24,6 @@
     * [[CloudFront]]
   * Discourse
     * [[Discourse Operations]]
-    * [[Discourse Admin]]
   * [[DNS Admin]]
   * [[Google Analytics]]
   * [[Jetty]]
