@@ -49,8 +49,9 @@ Test the ability to run docker without root.
 
     sudo -i
     cd /var/discourse
-    ./discourse-setup
 
-Discourse is configured with `/var/discourse/containers/app.yml`.
+Configure `/var/discourse/containers/app.yml` as required.
+
+    ./discourse-setup
 
 SSL keys go in `/var/discourse/shared/standalone/ssl`.
