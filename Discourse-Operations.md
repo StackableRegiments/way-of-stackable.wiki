@@ -51,9 +51,6 @@ Test the ability to run docker without root.
     cd /var/discourse
     ./discourse-setup
 
-`Hostname for your Discourse? [discourse.example.com]: `
-`Email address for admin account? [me@example.com]: `
-`SMTP server address? [smtp.example.com]: `
-`SMTP user name? [postmaster@discourse.example.com]: `
-`SMTP port [587]:`
-`SMTP password? []: `
+Discourse is configured with `/var/discourse/containers/app.yml`.
+
+SSL keys go in `/var/discourse/shared/standalone/ssl`.
