@@ -49,6 +49,7 @@ Test the ability to run docker without root.
 
     sudo -i
     cd /var/discourse
+    cp samples/standalone.yml containers/app.yml
 
 Configure `/var/discourse/containers/app.yml` as required.
 
