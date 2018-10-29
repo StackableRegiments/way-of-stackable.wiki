@@ -56,3 +56,24 @@ Configure `/var/discourse/containers/app.yml` as required.
     ./discourse-setup
 
 SSL keys go in `/var/discourse/shared/standalone/ssl`.
+
+# Upgrading
+
+## Prepare for upgrade
+
+Stop the discourse app.
+
+    /var/discourse/launcher stop app
+
+Take an image of the discourse app EC2 instance.
+Take a snapshot of the discourse DB RDS instance.
+
+## Initiate upgrade
+
+    cd /var/discourse
+    git pull
+    ./launcher rebuild app
+
+Start the discourse app.
+
+    /var/discourse/launcher start app
