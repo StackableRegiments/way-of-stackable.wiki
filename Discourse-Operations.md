@@ -70,6 +70,7 @@ Take a snapshot of the discourse DB RDS instance.
 
 ## Initiate upgrade
 
+    sudo -i
     cd /var/discourse
     git pull
     ./launcher rebuild app
