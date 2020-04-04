@@ -61,21 +61,29 @@ SSL keys go in `/var/discourse/shared/standalone/ssl`.
 
 This is a chat system that integrates via Google Tag Manager.
 
+### GTM
 - Log in to tagmanager.google.com.
 - Create an Account (if it doesn't exist).
 - Create a Container (if it doesn't exist).
 - Get the container key (eg GTM-XXXXXXX).
 
+### Discourse
 - Log in to the discourse instance as an Admin user.
 - Search Settings for "gtm container id".
 - Enter the container key.
 - Search Settings for "content security policy script src".
-- Add two entries: "https://tagmanager.google.com/" and "https://www.googletagmanager.com/".
+- Add four entries: 
+    https://tagmanager.google.com/
+    https://www.googletagmanager.com/
+    'unsafe-inline'
+    https://app.chaport.com/
 
+### Chabot
 - Log in to the Chabot site as an Admin user.
 - Go to Settings | Installation Code.
 - Copy the Installation Code.
 
+### GTM
 - Return to Google Tag Manager.
 - Go to Workspace | Overview.
 - Click "Add a new tag".
@@ -86,7 +94,6 @@ This is a chat system that integrates via Google Tag Manager.
 - Select "All Pages".
 - Click Save.
 - Click Publish (choose a version name like v1).
-
 
 # Upgrading
 
