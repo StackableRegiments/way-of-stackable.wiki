@@ -73,6 +73,7 @@ This is a chat system that integrates via Google Tag Manager.
 - Enter the container key.
 - Search Settings for "content security policy script src".
 - Add four entries: 
+
     https://tagmanager.google.com/
     https://www.googletagmanager.com/
     'unsafe-inline'
