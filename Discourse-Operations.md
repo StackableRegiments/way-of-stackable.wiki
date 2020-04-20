@@ -57,7 +57,7 @@ Configure `/var/discourse/containers/app.yml` as required.
 
 SSL keys go in `/var/discourse/shared/standalone/ssl`.
 
-## Chabot integration
+## Chaport integration
 
 This is a chat system that integrates via Google Tag Manager.
 
@@ -78,8 +78,8 @@ This is a chat system that integrates via Google Tag Manager.
   - 'unsafe-inline'
   - https://app.chaport.com/
 
-### Chabot
-- Log in to the Chabot site as an Admin user.
+### Chaport
+- Log in to the Chaport site as an Admin user.
 - Go to Settings | Installation Code.
 - Copy the Installation Code.
 
@@ -87,7 +87,7 @@ This is a chat system that integrates via Google Tag Manager.
 - Return to Google Tag Manager.
 - Go to Workspace | Overview.
 - Click "Add a new tag".
-- Set tag name to "Chabot live chat".
+- Set tag name to "Chaport live chat".
 - Click on Tag Configuration and select Custom HTML.
 - Paste the Installation Code.
 - Click on Triggering.
